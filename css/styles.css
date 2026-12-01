@@ -287,3 +287,7 @@ footer .logo img{width:120px;height:120px}
 .welcome-photo img{aspect-ratio:4/3}
 .banner,.band{background-position:center 40%}
 @media(max-width:860px){.gallery{grid-template-columns:1fr 1fr}.nav{height:auto}}
+
+/* 8 features: 4 per row on desktop */
+@media(min-width:861px){.features{grid-template-columns:repeat(4,1fr)}}
+.logo img{object-fit:contain}
